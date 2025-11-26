@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|c:\\users\\yegor\\web\\932221.davydov.yegor.lab11\\lab_11\\lab_11.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|solutionrelative:lab_11\\lab_11.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|c:\\users\\yegor\\web\\932221.davydov.yegor.lab11\\lab_11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|solutionrelative:lab_11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|c:\\users\\yegor\\web\\932221.davydov.yegor.lab11\\lab_11\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|solutionrelative:lab_11\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|c:\\users\\yegor\\web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|solutionrelative:lab_11\\wwwroot\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|c:\\users\\yegor\\web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|solutionrelative:lab_11\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|c:\\users\\yegor\\web\\932221.davydov.yegor.lab11\\lab_11\\lab_11.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C974B676-100A-43AD-BE31-57D27D317E6C}|lab_11\\lab_11.csproj|solutionrelative:lab_11\\lab_11.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\Program.cs",
+              "RelativeDocumentMoniker": "lab_11\\Program.cs",
+              "ToolTip": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\Program.cs",
+              "RelativeToolTip": "lab_11\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:45:55.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\appsettings.json",
+              "RelativeDocumentMoniker": "lab_11\\appsettings.json",
+              "ToolTip": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\appsettings.json",
+              "RelativeToolTip": "lab_11\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-26T17:45:54.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\site.css",
+              "RelativeDocumentMoniker": "lab_11\\wwwroot\\site.css",
+              "ToolTip": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\site.css",
+              "RelativeToolTip": "lab_11\\wwwroot\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-26T17:45:45.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "favicon.ico - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "DocumentMoniker": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\favicon.ico",
+              "RelativeDocumentMoniker": "lab_11\\wwwroot\\favicon.ico",
+              "ToolTip": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\favicon.ico - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "RelativeToolTip": "lab_11\\wwwroot\\favicon.ico - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2025-11-26T17:45:43.452Z",
+              "EditorCaption": " - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "lab_11",
+              "DocumentMoniker": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\lab_11.csproj",
+              "RelativeDocumentMoniker": "lab_11\\lab_11.csproj",
+              "ToolTip": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\lab_11.csproj",
+              "RelativeToolTip": "lab_11\\lab_11.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T17:45:40.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab_11",
+              "DocumentMoniker": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\lab_11.csproj",
+              "RelativeDocumentMoniker": "lab_11\\lab_11.csproj",
+              "ToolTip": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\lab_11.csproj",
+              "RelativeToolTip": "lab_11\\lab_11.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T17:42:33.939Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

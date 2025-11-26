@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "AfUASQ25aAQ55KJAVNEzuEMp0daLoiQ19z7NkstiTgQ=",
+  "Source": "lab_11",
+  "BasePath": "_content/lab_11",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "lab_11\\wwwroot",
+      "Source": "lab_11",
+      "ContentRoot": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\",
+      "BasePath": "_content/lab_11",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\favicon.ico",
+      "SourceId": "lab_11",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\",
+      "BasePath": "_content/lab_11",
+      "RelativePath": "favicon.ico",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\site.css",
+      "SourceId": "lab_11",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Yegor\\Web\\932221.davydov.yegor.lab11\\lab_11\\wwwroot\\",
+      "BasePath": "_content/lab_11",
+      "RelativePath": "site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\site.css"
+    }
+  ]
+}
